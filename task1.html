@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title>
+</head>
+<body>
+    <h1 style="font-size: 30px;color: rgb(19, 18, 19);">STUDENT REGISTRATION FORM</h1>
+
+    <form>
+        <label for="fullname" style="font-size: 20px;"><b>Full Name:</b></label>
+        <input type="text" name="fullname" id="fullname" placeholder="Enter your full name" required> <br>
+
+        <label for="email" style="font-size: 20px;"><b>Your email:</b></label>
+        <input type="email" name="email" id="email" placeholder="Enter your email" required> <br>
+
+        <label for="password" style="font-size: 20px;"><b>Password:</b></label>
+        <input type="password" name="password" id="password" placeholder="Enter your password" required> <br>
+
+        <label for="gender" style="font-size: 20px;"><b>Gender:</b></label>
+        <input type="radio" name="gender" value="male"> 
+        <label>Male</label>
+        <input type="radio" name="gender" value="female"> 
+        <label>Female</label> <br>
+
+        <label for="hobbies" style="font-size: 20px;"><b>Hobbies:</b></label>
+        <input type="checkbox" name="hobbies" value="reading">
+        <label>Reading</label>
+        <input type="checkbox" name="hobbies" value="sports">
+        <label>Sports</label>
+        <input type="checkbox" name="hobbies" value="music">
+        <label>Music</label>
+        <input type="checkbox" name="hobbies" value="playing">
+        <label>Playing</label>
+        <input type="checkbox" name="hobbies" value="dancing">
+        <label>Dancing</label> <br>
+         
+        <label for="courseselection" style="font-size: 20px;"><b>Course Selection:</b></label>
+        <select name="courseselection" id="courseselection">
+            <option value="htmlbasics">HTML Basics</option>
+            <option value="css stlying">CSS Styling</option>
+            <option value="javascript">JavaScript</option>
+        </select> <br> <br>
+
+        <input type="Submit" id="Submit" name="Submit">
+    </form>
+    
+</body>
+</html>
